@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Harb · Appointment Setter &amp; Customer Service</title>
+<meta name="description" content="Omar Harb, appointment setter and customer service professional in Giza, Egypt. Three years on the phone with US customers: AT&amp;T, Remedi Pest Control and Concentrix (Booking.com).">
+<meta name="author" content="Omar Harb">
+<meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' fill='%23faf7f2' text-anchor='middle'%3EOH%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Omar Harb · Appointment Setter &amp; Customer Service">
+<meta property="og:description" content="Three years on the phone with US customers: AT&amp;T, Remedi Pest Control, Concentrix (Booking.com). Fluent English (C1), native Arabic, remote from Giza, Egypt.">
+<style>
+  :root{
+    --paper:#faf7f2;
+    --ink:#17150f;
+    --muted:#6b6459;
+    --rule:#e4ddd1;
+    --accent:#8f4a1f;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  a{color:inherit}
+  a:hover{color:var(--accent)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  /* ---------- header ---------- */
+  header{padding:64px 0 0}
+  .eyebrow{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 22px
+  }
+  h1{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(2.6rem,9vw,4rem);
+    line-height:1.02;
+    letter-spacing:-.02em;
+    margin:0 0 14px;
+  }
+  .role{
+    font-size:clamp(.95rem,2.6vw,1.05rem);
+    letter-spacing:.02em;
+    color:var(--ink);
+    margin:0 0 6px;
+  }
+  .role span{color:var(--muted)}
+  .where{margin:0;color:var(--muted);font-size:.95rem}
+  .contact{
+    display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;
+    margin:26px 0 0;font-size:.93rem
+  }
+  .contact a{text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+  .contact a:hover{border-color:var(--accent)}
+  .contact .sep{color:var(--rule)}
+
+  .cta{
+    display:inline-flex;align-items:center;gap:9px;
+    margin:28px 0 0;padding:11px 20px;
+    border:1px solid var(--ink);border-radius:999px;
+    font-size:.9rem;text-decoration:none;letter-spacing:.01em;
+    transition:background .18s ease,color .18s ease
+  }
+  .cta:hover{background:var(--ink);color:var(--paper)}
+  .cta svg{width:14px;height:14px;flex:none}
+
+  .lede{
+    font-family:var(--serif);
+    font-size:clamp(1.12rem,3vw,1.3rem);
+    line-height:1.62;
+    margin:44px 0 0;
+    max-width:62ch;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 0}
+  h2{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;margin:0 0 4px;
+  }
+  .rule{height:1px;background:var(--rule);margin:12px 0 30px}
+
+  .job{padding:0 0 30px}
+  .job:last-child{padding-bottom:0}
+  .job-head{
+    display:flex;justify-content:space-between;align-items:baseline;
+    gap:8px 20px;flex-wrap:wrap;margin:0 0 2px
+  }
+  .job h3{
+    font-family:var(--serif);font-weight:400;
+    font-size:1.22rem;line-height:1.3;margin:0;letter-spacing:-.005em
+  }
+  .when{
+    font-size:.82rem;letter-spacing:.04em;color:var(--muted);
+    white-space:nowrap;font-variant-numeric:tabular-nums
+  }
+  .org{color:var(--muted);font-size:.94rem;margin:0 0 10px}
+  .org em{font-style:normal;color:var(--muted);opacity:.75}
+  ul{margin:0;padding:0;list-style:none}
+  .job li{
+    position:relative;padding-left:16px;margin:0 0 5px;
+    font-size:.95rem;color:#332f27
+  }
+  .job li::before{
+    content:"";position:absolute;left:0;top:.66em;
+    width:5px;height:1px;background:var(--accent);opacity:.7
+  }
+
+  /* ---------- projects ---------- */
+  .proj{
+    border-top:1px solid var(--rule);padding:20px 0;
+    display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:baseline
+  }
+  .proj:first-of-type{border-top:none;padding-top:0}
+  .proj h3{font-family:var(--serif);font-weight:400;font-size:1.12rem;margin:0}
+  .proj p{grid-column:1/-1;margin:2px 0 0;font-size:.94rem;color:#332f27}
+  .proj .go{
+    font-size:.85rem;text-decoration:none;color:var(--accent);
+    border-bottom:1px solid transparent;white-space:nowrap
+  }
+  .proj .go:hover{border-color:var(--accent)}
+
+  /* ---------- skills ---------- */
+  .skills{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px 28px;margin:0
+  }
+  .skills li{
+    font-size:.94rem;color:#332f27;padding-left:14px;position:relative
+  }
+  .skills li::before{
+    content:"";position:absolute;left:0;top:.72em;
+    width:4px;height:4px;border-radius:50%;background:var(--accent);opacity:.65
+  }
+
+  /* ---------- education ---------- */
+  .edu{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+  .edu h3{font-family:var(--serif);font-weight:400;font-size:1.1rem;margin:0 0 2px}
+  .edu p{margin:0;font-size:.93rem;color:var(--muted)}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:64px;border-top:1px solid var(--rule);
+    padding:26px 0 56px;font-size:.88rem;color:var(--muted)
+  }
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 10px}
+  footer a{text-decoration:none;border-bottom:1px solid var(--rule)}
+  footer a:hover{color:var(--accent);border-color:var(--accent)}
+
+  @media (max-width:560px){
+    header{padding-top:44px}
+    .skills{grid-template-columns:1fr}
+    .proj{grid-template-columns:1fr}
+    .proj .go{grid-row:3;margin-top:6px}
+    .lede{margin-top:34px}
+    section{padding-top:44px}
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--paper:#14130f;--ink:#f4efe6;--muted:#a49c8e;--rule:#2c2922;--accent:#d08a55}
+    .job li,.proj p,.skills li{color:#ddd6c9}
+  }
+  @media print{
+    :root{--paper:#fff;--ink:#000;--muted:#444;--rule:#bbb;--accent:#000}
+    header{padding-top:0}
+    .cta{display:none}
+    section{padding-top:26px;break-inside:avoid}
+    .job{break-inside:avoid}
+    footer{margin-top:30px;padding-bottom:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Portfolio</p>
+    <h1>Omar Harb</h1>
+    <p class="role">Appointment Setter <span>·</span> Customer Service &amp; Sales</p>
+    <p class="where">Giza, Egypt · remote · US business hours</p>
+
+    <div class="contact">
+      <a href="mailto:omvrhvrb@gmail.com">omvrhvrb@gmail.com</a>
+      <span class="sep">/</span>
+      <a href="tel:+201066335222">+20 106 633 5222</a>
+      <span class="sep">/</span>
+      <a href="https://www.linkedin.com/in/omvrhvrb/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <a class="cta" href="Omar_Harb_CV.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+      Download CV
+    </a>
+
+    <p class="lede">Three years on the phone with US customers: 18 months setting appointments at AT&amp;T across roofing and solar campaigns, 9 months closing inbound leads for a US pest control company, and 9 months handling Booking.com customers at Concentrix. Steady with objections and follow-up, fluent in English and Arabic, and set up to work full time from a quiet home office.</p>
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="rule"></div>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Appointment Setter / Inbound Sales</h3>
+        <span class="when">Apr 2026 – Dec 2026</span>
+      </div>
+      <p class="org">Remedi Pest Control · US inbound sales <em>(remote)</em></p>
+      <ul>
+        <li>Called Facebook leads the same day they came in, ran discovery on what the customer was seeing, and presented the service and the offer.</li>
+        <li>Booked the service window on the route, then walked the customer through the agreement and autopay setup while they were still on the call.</li>
+        <li>Handled price, cancellation and "I need to talk to my spouse" objections without letting the booking stall.</li>
+        <li>Logged every lead and booking in HighLevel (GoHighLevel) CRM.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Appointment Setter</h3>
+        <span class="when">Oct 2024 – Mar 2026</span>
+      </div>
+      <p class="org">AT&amp;T · roofing and solar campaigns</p>
+      <ul>
+        <li>Worked two outbound campaigns back to back, roofing and then solar, calling US homeowners and introducing the service.</li>
+        <li>Qualified each prospect's situation before booking, so the appointments that reached the closers were worth their time.</li>
+        <li>Handled objections in the first few seconds of the call and kept the same pace from the first dial of the shift to the last.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Customer Service Representative</h3>
+        <span class="when">Jan 2024 – Sep 2024</span>
+      </div>
+      <p class="org">Concentrix · Booking.com account</p>
+      <ul>
+        <li>Supported Booking.com customers by phone with booking questions, changes and problems, in a calm and professional tone.</li>
+        <li>Listened for the real need behind each call and found a workable answer, escalating when the case needed it.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Founder &amp; Owner</h3>
+        <span class="when">2023</span>
+      </div>
+      <p class="org">Codex · small web studio</p>
+      <ul>
+        <li>Talked with business owners who wanted a website built, worked out what they actually needed, and quoted the work.</li>
+        <li>Stayed with each client from the first conversation through to delivery, in a small team where the client side was mine.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Founder</h3>
+        <span class="when">2026 – Present</span>
+      </div>
+      <p class="org">LAmerri · handmade accessories brand</p>
+      <ul>
+        <li>Built and run a small brand on my own: production with local craftsmen, pricing, the online store, and every customer conversation from first question to delivery.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="rule"></div>
+
+    <div class="proj">
+      <h3>LAmerri: online store</h3>
+      <a class="go" href="https://lamerri-store.onrender.com" target="_blank" rel="noopener">Visit site ↗</a>
+      <p>A handmade accessories brand I founded and run, with its own online store: product pages, checkout with deposit, order tracking, an admin side for orders and stock, and email notifications. Built and maintained end to end.</p>
+    </div>
+
+    <div class="proj">
+      <h3>Tawafouq: company website and web app</h3>
+      <a class="go" href="https://tawafouq.com" target="_blank" rel="noopener">Visit site ↗</a>
+      <p>Freelance build for a client: a company website plus an installable web app that runs from the browser and can be added to the home screen on a phone.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="rule"></div>
+    <ul class="skills">
+      <li>Appointment setting &amp; booking</li>
+      <li>Outbound cold calling &amp; lead qualification</li>
+      <li>Objection handling &amp; rapport building</li>
+      <li>Customer issue resolution</li>
+      <li>Clear spoken English (C1) &amp; native Arabic</li>
+      <li>CRM, dialer and scheduling tools</li>
+      <li>GoHighLevel, pipeline notes &amp; follow-up</li>
+      <li>Remote work, US hours, reliable schedule</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="rule"></div>
+    <div class="edu">
+      <div>
+        <h3>Bachelor's Degree in Computers and Information</h3>
+        <p>October 6 University, Giza, Egypt</p>
+      </div>
+      <span class="when">2026</span>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-links">
+      <a href="mailto:omvrhvrb@gmail.com">omvrhvrb@gmail.com</a>
+      <a href="tel:+201066335222">+20 106 633 5222</a>
+      <a href="https://www.linkedin.com/in/omvrhvrb/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="Omar_Harb_CV.pdf" download>CV (PDF)</a>
+    </div>
+    <p style="margin:0">Omar Harb · Giza, Egypt · available full time, including US business hours.</p>
+  </footer>
+
+</div>
+</body>
+</html>
